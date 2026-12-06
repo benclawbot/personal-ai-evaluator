@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "domains": {
+    "software": [
+      {
+        "id": "requirements",
+        "criterion": "Verify every explicit requirement against actual changed artifact.",
+        "required": true,
+        "weight": 30
+      },
+      {
+        "id": "regression",
+        "criterion": "Run relevant tests and compare failures against baseline; add focused regression tests where feasible.",
+        "required": true,
+        "weight": 25
+      },
+      {
+        "id": "build",
+        "criterion": "Run applicable build and lint; document applicability and evidence.",
+        "required": true,
+        "weight": 15
+      },
+      {
+        "id": "security",
+        "criterion": "Review diff for security, privacy and destructive changes.",
+        "required": true,
+        "weight": 15
+      },
+      {
+        "id": "mobile",
+        "criterion": "For UI check desktop and mobile portrait/landscape, overflow, touch and console errors; document non-applicability for non-UI. Emulation is not actual device testing.",
+        "required": true,
+        "weight": 15
+      }
+    ],
+    "image": [
+      {
+        "id": "requirements",
+        "criterion": "Match explicit composition, content and style; override incompatible defaults.",
+        "required": true,
+        "weight": 30
+      },
+      {
+        "id": "realism",
+        "criterion": "Photographic realism, natural textures and plausible geometry unless overridden.",
+        "required": true,
+        "weight": 25
+      },
+      {
+        "id": "lighting",
+        "criterion": "Neutral natural daylight, realistic shadows, no unrequested exterior artificial or warm interior lighting.",
+        "required": true,
+        "weight": 20
+      },
+      {
+        "id": "colors",
+        "criterion": "Believable colors, no oversaturation, HDR or exaggerated reflections.",
+        "required": true,
+        "weight": 15
+      },
+      {
+        "id": "environment",
+        "criterion": "Credible architecture, materials, ecological vegetation density and camera perspective.",
+        "required": true,
+        "weight": 10
+      }
+    ],
+    "music": [
+      {
+        "id": "requirements",
+        "criterion": "Honor requested genre, arrangement and reference; apply techno defaults only to compatible requests.",
+        "required": true,
+        "weight": 15
+      },
+      {
+        "id": "texture",
+        "criterion": "For compatible warehouse techno: raw saturated sound, evolving distortion and extended feedback; avoid video-game-like leads.",
+        "required": true,
+        "weight": 30
+      },
+      {
+        "id": "rhythm",
+        "criterion": "For compatible warehouse techno: driving TR-909-style rhythm and TB-303-style bass; avoid unwanted funky percussion.",
+        "required": true,
+        "weight": 25
+      },
+      {
+        "id": "arrangement",
+        "criterion": "For compatible warehouse techno: filter evolution, variation, build-ups and drops, minimal or no lead melody unless requested.",
+        "required": true,
+        "weight": 20
+      },
+      {
+        "id": "production",
+        "criterion": "Assess mix by listening or accessible audio evidence; distinguish measurable properties from taste.",
+        "required": true,
+        "weight": 10
+      }
+    ]
+  }
+}
