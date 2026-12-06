@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "examples": [],
+  "guidance": "Add only authorized examples with domain, artifact reference, accept/reject label, specific reason, date and whether feedback is a standing preference or task-specific."
+}
