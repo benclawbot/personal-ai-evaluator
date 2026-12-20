@@ -1,6 +1,6 @@
 # Personal AI Evaluator v0.1
 
-![Personal AI Evaluator · Project House](assets/project-house-hero.svg)
+![Personal AI Evaluator · Project House](assets/project-house-hero.webp)
 
 
 Portable evidence-based acceptance gate for software, images and music. No API keys or server required. The evaluator validates supplied observations; it does not independently inspect artifacts or authenticate evidence.
